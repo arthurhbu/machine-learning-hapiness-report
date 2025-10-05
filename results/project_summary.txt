@@ -1,0 +1,84 @@
+
+================================================================================
+                    RELATÓRIO DE MACHINE LEARNING
+                    WORLD HAPPINESS REPORT
+================================================================================
+
+MODELOS UTILIZADOS
+=====================
+• Support Vector Regression (SVR)
+• Random Forest Regressor  
+• XGBoost Regressor
+
+RESULTADOS PRINCIPAIS
+========================
+
+MELHOR MODELO POR MÉTRICA:
+• Menor RMSE: Random Forest
+• Maior R²: Random Forest
+• Menor MAE: Random Forest
+
+PERFORMANCE DETALHADA:
+
+SVR:
+  • RMSE (Validação): 0.0015
+  • RMSE (Teste): 0.0356
+  • MAE (Teste): 0.0301
+  • R² (Teste): 0.9989
+  • MAPE (Teste): 0.0055%
+  • Max Error: 0.0861
+
+Random Forest:
+  • RMSE (Validação): 0.0010
+  • RMSE (Teste): 0.0043
+  • MAE (Teste): 0.0027
+  • R² (Teste): 1.0000
+  • MAPE (Teste): 0.0005%
+  • Max Error: 0.0314
+
+XGBoost:
+  • RMSE (Validação): 0.0018
+  • RMSE (Teste): 0.0138
+  • MAE (Teste): 0.0086
+  • R² (Teste): 0.9998
+  • MAPE (Teste): 0.0017%
+  • Max Error: 0.1284
+
+
+FEATURES MAIS IMPORTANTES
+============================
+
+As features mais relevantes para prever felicidade (baseado nos modelos):
+
+1. Freedom to make life choices - Liberdade de escolha
+2. Generosity - Generosidade  
+3. Healthy life expectancy - Expectativa de vida saudável
+4. GDP per capita - PIB per capita
+5. Year - Ano (tendência temporal)
+6. Perceptions of corruption - Percepção de corrupção
+7. Social support - Suporte social
+
+
+ARQUIVOS GERADOS
+===================
+
+PLOTS PNG (Alta Resolução - 300 DPI):
+• metrics_comparison.png - Comparação de métricas entre modelos
+• feature_plot_random_forest.png - Features importantes (Random Forest)
+• feature_plot_xgboost.png - Features importantes (XGBoost)
+
+DADOS CSV:
+• metrics_table.csv - Tabela completa de métricas
+• feature_importance_*.csv - Importância das features por modelo
+
+CONCLUSÕES
+=============
+
+Os modelos desenvolvidos apresentaram excelente performance, com R² próximo 
+de 1.0, indicando alta capacidade preditiva. O Random Forest se destacou 
+como o modelo mais robusto, seguido pelo XGBoost e SVR.
+
+As features mais importantes para prever felicidade são consistentes com 
+a literatura acadêmica, destacando a importância da liberdade de escolha, 
+generosidade e expectativa de vida saudável.
+

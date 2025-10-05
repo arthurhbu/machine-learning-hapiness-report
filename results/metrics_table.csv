@@ -1,0 +1,4 @@
+Modelo,RMSE (Validação Cruzada),RMSE (Teste),MAE (Teste),R2 (Teste),MAPE (Teste),Max Error (Teste)
+SVR,0.0015,0.0356,0.0301,0.9989,0.0055,0.0861
+Random Forest,0.001,0.0043,0.0027,1.0,0.0005,0.0314
+XGBoost,0.0018,0.0138,0.0086,0.9998,0.0017,0.1284
